@@ -29,11 +29,11 @@
         h1 { margin-bottom: 1.5rem; letter-spacing: 2px; }
 
         /* Modern Buttons */
-        .btn {
+	.btna {
             display: block;
             margin: 10px 0;
             padding: 12px 20px;
-            background: linear-gradient(135deg, #000077, #0000FF);
+            background: linear-gradient(135deg, #EE2200, #EE220F);
             color: white;
             text-decoration: none;
             border-radius: 10px;
@@ -41,7 +41,41 @@
             font-weight: bold;
         }
 
-        .btn:hover {
+        .btna:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #CC1100, #EE220F);
+        }
+	
+	.btnb {
+            display: block;
+            margin: 10px 0;
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #00CC00, #00AA00);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: transform 0.2s, background 0.2s;
+            font-weight: bold;
+        }
+
+        .btnb:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #00FF00, #00AA00);
+        }
+
+        .btnc {
+            display: block;
+            margin: 10px 0;
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #000066, #0000FF);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: transform 0.2s, background 0.2s;
+            font-weight: bold;
+        }
+
+        .btnc:hover {
             transform: scale(1.05);
             background: linear-gradient(135deg, #0000AA, #0000FF);
         }
@@ -58,8 +92,9 @@
         <h1>REnder Studios</h1>
         
         <ul>
-            <li><a href="Calc1.zip" class="btn" download>Calculator 1.0</a></li>
-            <li><a href="tXt_pack.zip" class="btn" download>tXt Pack 1.0</a></li>
+            <li><a href="Calc1.zip" class="btna" download>Calculator 1.0</a></li>
+            <li><a href="tXt_pack.zip" class="btnb" download>tXt Pack 1.0</a></li>
+	    <li><a href="ActInterpreter.zip" class="btnc" download>Act The Interpreter</a></li>
         </ul>
 
         <footer>
@@ -69,3 +104,5 @@
 
 </body>
 </html>
+
+
